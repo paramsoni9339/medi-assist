@@ -131,7 +131,7 @@ export function AIHealthAssistant() {
   const { toast } = useToast()
 
   // Gemini API configuration
-  const GEMINI_API_KEY = process.env.NEXT_PUBLIC_GEMINI_API_KEY || "AIzaSyDytAZp7E8JreU0O-Cgt3n4A5C2HZN4KYY"
+  const GEMINI_API_KEY = process.env.NEXT_PUBLIC_GEMINI_API_KEY
   const GENERATE_API_URL = `https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-latest:generateContent?key=${GEMINI_API_KEY}`
 
   // Make getExplanation globally accessible
